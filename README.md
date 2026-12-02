@@ -21,3 +21,5 @@ python main.py --demo
 ```
 
 See the [technical guide](TECHNICAL.md), [results](RESULTS.md), [limitations](LIMITATIONS.md), and [ethics notes](ETHICS.md).
+
+The project code is available under the [MIT License](LICENSE).
