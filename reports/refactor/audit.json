@@ -1,0 +1,331 @@
+{
+  "inventory": [
+    ".gitignore",
+    "DATA_DICTIONARY.md",
+    "ETHICS.md",
+    "EXPERIMENT_PROTOCOL.md",
+    "LIMITATIONS.md",
+    "METHODOLOGY.md",
+    "MIGRATION_PLAN.md",
+    "MIGRATION_REPORT.md",
+    "README.md",
+    "RESULTS.md",
+    "main.py",
+    "pytest.ini",
+    "requirements-research.txt",
+    "requirements.txt",
+    "scripts/verify_migration.py",
+    "src/__init__.py",
+    "src/analysis.py",
+    "src/calibration.py",
+    "src/camera.py",
+    "src/demo.py",
+    "src/experiment.py",
+    "src/eye_tracker.py",
+    "src/filtering.py",
+    "src/models.py",
+    "src/paths.py",
+    "src/protocol.py",
+    "src/research_cli.py",
+    "src/statistics.py",
+    "src/storage.py",
+    "src/ui/__init__.py",
+    "src/ui/app.py",
+    "src/ui/calibration_dialog.py",
+    "src/ui/demo_source.py",
+    "src/ui/experiment_window.py",
+    "src/ui/gaze_overlay.py",
+    "src/ui/main_window.py",
+    "src/ui/pages.py",
+    "src/ui/startup_dialog.py",
+    "src/ui/theme.py",
+    "src/ui/tracking_worker.py",
+    "src/ui/validation_dialog.py",
+    "src/ui/widgets.py",
+    "src/validation.py",
+    "tests/conftest.py",
+    "tests/test_analysis.py",
+    "tests/test_calibration.py",
+    "tests/test_experiment_storage.py",
+    "tests/test_eye_tracker.py",
+    "tests/test_research.py",
+    "tests/test_ui.py"
+  ],
+  "source_sha256": {
+    "DATA_DICTIONARY.md": "db48545fe0bdb7dcd7a92d8cd0a116fea10d5bd153334a5f1163933ca36063fb",
+    "ETHICS.md": "d5afe0721de3b660900d279c70e4c95b02c12af018e49aaadeb598b8b7d45b0d",
+    "pytest.ini": "6c6ccf864e8f2d2e0223ee8e39bfde660c12435aa37d81e2b14000a6bee15003",
+    "requirements.txt": "c0c3a67222cd60fd16d66c90b326e33a56935741d34f185796ab44a572677c30",
+    "LIMITATIONS.md": "1aa30bc08f20e4ec5af99cb7d59abda15a392997784da0289b68c8db70781580",
+    "requirements-research.txt": "92b40cac67b34b8605b4b3287723e8681d18def894068c990ea235ff0f3912b9",
+    "METHODOLOGY.md": "e8647a710719fdfadfe07cb6260b5b530dce63b1bcaba975b98b95b95288e081",
+    "MIGRATION_PLAN.md": "a3853d0df4d64ce1551eb0c0155a0038f0a875b1dc98af63dd223c504b3581b1",
+    "README.md": "e782104975803383a26ba22c176137f5af725c615cf65a64b76498e427791a35",
+    "RESULTS.md": "2bf386749db97c85dd6cd3ac8e21d3cd17557aca5127af6bbe68e511818cbb9e",
+    ".gitignore": "57d8432b3ef798c87b1a016b3bdeb2205afe6543c7324011c7b89fbbb2c21cd8",
+    "EXPERIMENT_PROTOCOL.md": "412aac42c6fbd631de5351b8240778456e32cbd0490b129d476525affc62c68b",
+    "main.py": "c2ba196a6eec5853220ac0536cdb842c2f1cfcee54d3d53c19808a8eb781ca33",
+    "MIGRATION_REPORT.md": "e1e40136e4fb29c3b767f449da6a3ceab724f46a46aae85a12e89e5be6e6a947",
+    "scripts/verify_migration.py": "4b0b4ba16af21e56214cdab7f6a114493bab1a2c68d56eafa7a6aced26605d44",
+    "src/analysis.py": "d1284523053f97a6941358e3ee3b2d74fff5a8af6380a6e0e88b67a218c5d219",
+    "src/models.py": "4e0b78f09ae5bc5fd0616fdfdf907e288b0c0ae244d299e26dd5d25d0e6126a4",
+    "src/paths.py": "6f2a723ad0b6ff13c8085a67c37e73aaefacb284a353f44e1391cfd1b134fc18",
+    "src/filtering.py": "6fe64aabbbde13e86ff68369eaa7e08e0010f40b8ea7fef6e4b1592013f25a1b",
+    "src/protocol.py": "a1ef009a48e047c495cee288b0a080f261594db20b545464b6125062d4eca535",
+    "src/research_cli.py": "491bca1a1a2b1ccdf001ca57ac061d769a742da2623f67bd53dd9d9a55c2d6b7",
+    "src/__init__.py": "a8aed5474bc00bced5bbcf4b4c753901acb1082b3cba089e6bb5e64bd213ac63",
+    "src/experiment.py": "00d66025fd1013ce53f9331dbc66f569d273ad53439d8dcc4ab29065fd5c8e03",
+    "src/camera.py": "9d1be99b6c1cee66a7bf4fc675528ced7514ff23d302e7924b1c4e93d4c84f5b",
+    "src/storage.py": "f8a1cbfd648ecd9164d38e14452efaa91a36375e3943ee187cf1344f8ab0f9ee",
+    "src/statistics.py": "f351b53ac2ca44810a710f417252da32fa71cfa2b977695ec25733cfb87c9df3",
+    "src/demo.py": "e578cbff0c4b4b7f56f58b1039af10771c91cc0cc6c236018e1869eadb8478c7",
+    "src/eye_tracker.py": "a4cd8a9fc59173238d24e8ae934d86539019de2996b547c44e2408bcf4b62777",
+    "src/calibration.py": "5721b2ec09408205e94b96470fb2cfdb49d4bbac9e2a12a57777475895f0edea",
+    "src/validation.py": "f0c810e90a06f6bc6d75126ca449f1a83fceace4b781c7654d7d3f81f27f057c",
+    "src/ui/main_window.py": "2a39e111dae688cf5e4f5c8038662ecdf4de1893e052dd771391df361bfc8ea5",
+    "src/ui/experiment_window.py": "57469e117d9f6ecc9c17fc999c24191bfc19f8418a2e65db79dd010f290106b6",
+    "src/ui/tracking_worker.py": "b5395eb6b7e9f1d8fdae325e7d0574714eac1b830832cc2ef429c3c447ec9e7e",
+    "src/ui/demo_source.py": "68f8d16090493ffcf4d0b35cab1e0eb5685f50b92a19ac86970f1998b387711e",
+    "src/ui/theme.py": "9a141afdd0574b9630c0ff2ba4f1eaa623b8d0d4f9edbae3efc739c490a39b9b",
+    "src/ui/__init__.py": "1553f3844e94831457a6f5aa349daf528ed7a682da8dc7506175d58a5c699de3",
+    "src/ui/gaze_overlay.py": "99d842f53de45ce05a270a7e0ba9a4350fb40a54f4be261c3a20bbae6a3e8201",
+    "src/ui/widgets.py": "6c7b1f3298fad94ca3d3d8b70387d2a93d5e8d09ffe535d4c64e6ea49238053a",
+    "src/ui/pages.py": "a55934e6e48832de993c7fe9cda6aace33c2091fe16040da0a7b02d5fde98e72",
+    "src/ui/validation_dialog.py": "0f411dd190d7c070398af1f6ac01b3de149b44f00afaf621eecbc9441ac6b750",
+    "src/ui/app.py": "f873df25d04a16d0e147b38ffa366ccb03b7323201ac3dd1add9c7a0a3039460",
+    "src/ui/calibration_dialog.py": "cae61289a867846e82226ac020d2731ba26aeada8b2e1f4a764080b334157656",
+    "src/ui/startup_dialog.py": "3aec84c24516546672b11f5f020cc1f63d46bcf46e4eee1e6c037fad8c5e00e3",
+    "tests/conftest.py": "f814c2475b597bee0266f430b7210f1e8b76bf93d02612f4df5f978b58aa40e4",
+    "tests/test_experiment_storage.py": "0e99c39870eebe756352cf025e1142f35dcabb756e784cb547b5cc10807dd378",
+    "tests/test_analysis.py": "e604d65ca1f8e7e954749515c99ec89d45d6558998da6d4c4199dc184893d5a5",
+    "tests/test_ui.py": "a5f533b8ebdb911c91a79ffd913c168926a22288891f6ded872eec01a0a39e73",
+    "tests/test_research.py": "aa8acf368f516133cac90809deb1b2b503eac119bd795e63c83911e015bb586e",
+    "tests/test_eye_tracker.py": "c11be6fd99c20da85c0561a0593b0370e52fd2cfb20a0fd4c7e8c6abe7b0a4ef",
+    "tests/test_calibration.py": "fc10a0b89c99c70baa7f94ba0ca99b3babb38f7d955dd92bbbcc9dd0ad3cb256"
+  },
+  "python_metrics": [
+    {
+      "file": "main.py",
+      "lines": 7,
+      "functions": 0,
+      "broad_except": 0
+    },
+    {
+      "file": "scripts/verify_migration.py",
+      "lines": 13,
+      "functions": 0,
+      "broad_except": 0
+    },
+    {
+      "file": "src/analysis.py",
+      "lines": 481,
+      "functions": 14,
+      "broad_except": 0
+    },
+    {
+      "file": "src/models.py",
+      "lines": 66,
+      "functions": 2,
+      "broad_except": 0
+    },
+    {
+      "file": "src/paths.py",
+      "lines": 44,
+      "functions": 4,
+      "broad_except": 0
+    },
+    {
+      "file": "src/filtering.py",
+      "lines": 87,
+      "functions": 7,
+      "broad_except": 0
+    },
+    {
+      "file": "src/protocol.py",
+      "lines": 77,
+      "functions": 5,
+      "broad_except": 0
+    },
+    {
+      "file": "src/research_cli.py",
+      "lines": 136,
+      "functions": 5,
+      "broad_except": 0
+    },
+    {
+      "file": "src/__init__.py",
+      "lines": 3,
+      "functions": 0,
+      "broad_except": 0
+    },
+    {
+      "file": "src/experiment.py",
+      "lines": 299,
+      "functions": 21,
+      "broad_except": 0
+    },
+    {
+      "file": "src/camera.py",
+      "lines": 90,
+      "functions": 7,
+      "broad_except": 0
+    },
+    {
+      "file": "src/storage.py",
+      "lines": 718,
+      "functions": 25,
+      "broad_except": 0
+    },
+    {
+      "file": "src/statistics.py",
+      "lines": 187,
+      "functions": 5,
+      "broad_except": 0
+    },
+    {
+      "file": "src/demo.py",
+      "lines": 134,
+      "functions": 4,
+      "broad_except": 0
+    },
+    {
+      "file": "src/eye_tracker.py",
+      "lines": 435,
+      "functions": 13,
+      "broad_except": 2
+    },
+    {
+      "file": "src/calibration.py",
+      "lines": 586,
+      "functions": 29,
+      "broad_except": 0
+    },
+    {
+      "file": "src/validation.py",
+      "lines": 117,
+      "functions": 3,
+      "broad_except": 0
+    },
+    {
+      "file": "src/ui/main_window.py",
+      "lines": 727,
+      "functions": 24,
+      "broad_except": 4
+    },
+    {
+      "file": "src/ui/experiment_window.py",
+      "lines": 778,
+      "functions": 31,
+      "broad_except": 0
+    },
+    {
+      "file": "src/ui/tracking_worker.py",
+      "lines": 183,
+      "functions": 4,
+      "broad_except": 1
+    },
+    {
+      "file": "src/ui/demo_source.py",
+      "lines": 101,
+      "functions": 5,
+      "broad_except": 0
+    },
+    {
+      "file": "src/ui/theme.py",
+      "lines": 376,
+      "functions": 2,
+      "broad_except": 0
+    },
+    {
+      "file": "src/ui/__init__.py",
+      "lines": 1,
+      "functions": 0,
+      "broad_except": 0
+    },
+    {
+      "file": "src/ui/gaze_overlay.py",
+      "lines": 350,
+      "functions": 15,
+      "broad_except": 0
+    },
+    {
+      "file": "src/ui/widgets.py",
+      "lines": 311,
+      "functions": 27,
+      "broad_except": 0
+    },
+    {
+      "file": "src/ui/pages.py",
+      "lines": 812,
+      "functions": 16,
+      "broad_except": 0
+    },
+    {
+      "file": "src/ui/validation_dialog.py",
+      "lines": 76,
+      "functions": 7,
+      "broad_except": 0
+    },
+    {
+      "file": "src/ui/app.py",
+      "lines": 72,
+      "functions": 1,
+      "broad_except": 2
+    },
+    {
+      "file": "src/ui/calibration_dialog.py",
+      "lines": 646,
+      "functions": 22,
+      "broad_except": 1
+    },
+    {
+      "file": "src/ui/startup_dialog.py",
+      "lines": 235,
+      "functions": 8,
+      "broad_except": 0
+    },
+    {
+      "file": "tests/conftest.py",
+      "lines": 31,
+      "functions": 4,
+      "broad_except": 0
+    },
+    {
+      "file": "tests/test_experiment_storage.py",
+      "lines": 101,
+      "functions": 8,
+      "broad_except": 0
+    },
+    {
+      "file": "tests/test_analysis.py",
+      "lines": 66,
+      "functions": 7,
+      "broad_except": 0
+    },
+    {
+      "file": "tests/test_ui.py",
+      "lines": 158,
+      "functions": 14,
+      "broad_except": 0
+    },
+    {
+      "file": "tests/test_research.py",
+      "lines": 241,
+      "functions": 22,
+      "broad_except": 0
+    },
+    {
+      "file": "tests/test_eye_tracker.py",
+      "lines": 94,
+      "functions": 13,
+      "broad_except": 0
+    },
+    {
+      "file": "tests/test_calibration.py",
+      "lines": 59,
+      "functions": 6,
+      "broad_except": 0
+    }
+  ],
+  "duplicate_function_bodies": []
+}

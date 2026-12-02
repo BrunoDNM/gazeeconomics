@@ -1,0 +1,33 @@
+         77509 function calls in 0.047 seconds
+
+   Ordered by: cumulative time
+   List reduced from 73 to 25 due to restriction <25>
+
+   ncalls  tottime  percall  cumtime  percall filename:lineno(function)
+        1    0.000    0.000    0.047    0.047 benchmark_refactor.py:139(participant_interval)
+        1    0.028    0.028    0.047    0.047 statistics.py:94(_cluster_interval)
+     6000    0.004    0.000    0.015    0.000 numeric.py:615(flatnonzero)
+     6000    0.001    0.000    0.007    0.000 fromnumeric.py:1881(nonzero)
+     6000    0.001    0.000    0.006    0.000 fromnumeric.py:53(_wrapfunc)
+     6000    0.004    0.000    0.004    0.000 {method 'nonzero' of 'numpy.ndarray' objects}
+     6000    0.002    0.000    0.004    0.000 fromnumeric.py:1768(ravel)
+      200    0.001    0.000    0.002    0.000 {method 'choice' of 'numpy.random._generator.Generator' objects}
+      400    0.000    0.000    0.001    0.000 fromnumeric.py:2979(prod)
+      200    0.000    0.000    0.001    0.000 fromnumeric.py:3385(mean)
+      401    0.000    0.000    0.001    0.000 fromnumeric.py:71(_wrapreduction)
+      200    0.000    0.000    0.001    0.000 _methods.py:101(_mean)
+     6002    0.001    0.000    0.001    0.000 {method 'ravel' of 'numpy.ndarray' objects}
+      604    0.001    0.000    0.001    0.000 {method 'reduce' of 'numpy.ufunc' objects}
+     6401    0.001    0.000    0.001    0.000 {built-in method builtins.getattr}
+     6200    0.000    0.000    0.000    0.000 {built-in method builtins.isinstance}
+     6214    0.000    0.000    0.000    0.000 {built-in method numpy.asanyarray}
+     6000    0.000    0.000    0.000    0.000 numeric.py:611(_flatnonzero_dispatcher)
+     6000    0.000    0.000    0.000    0.000 fromnumeric.py:1764(_ravel_dispatcher)
+     6000    0.000    0.000    0.000    0.000 fromnumeric.py:1877(_nonzero_dispatcher)
+      200    0.000    0.000    0.000    0.000 _methods.py:67(_count_reduce_items)
+        1    0.000    0.000    0.000    0.000 function_base.py:4292(quantile)
+        1    0.000    0.000    0.000    0.000 function_base.py:4547(_quantile_unchecked)
+        1    0.000    0.000    0.000    0.000 function_base.py:3763(_ureduce)
+        1    0.000    0.000    0.000    0.000 function_base.py:4697(_quantile_ureduce_func)
+
+

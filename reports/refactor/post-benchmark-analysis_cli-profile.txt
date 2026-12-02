@@ -1,0 +1,33 @@
+         169816 function calls (169412 primitive calls) in 0.101 seconds
+
+   Ordered by: cumulative time
+   List reduced from 392 to 25 due to restriction <25>
+
+   ncalls  tottime  percall  cumtime  percall filename:lineno(function)
+        1    0.000    0.000    0.105    0.105 benchmark_refactor.py:199(analysis_cli)
+        1    0.000    0.000    0.104    0.104 research_cli.py:129(main)
+        1    0.001    0.001    0.100    0.100 research_cli.py:104(analyze_dataset)
+       36    0.006    0.000    0.067    0.002 statistics.py:28(derive_trial)
+     7202    0.028    0.000    0.044    0.000 dataclasses.py:1540(replace)
+        3    0.009    0.003    0.018    0.006 storage.py:670(load_trials)
+        1    0.000    0.000    0.012    0.012 protocol.py:50(runtime_versions)
+        5    0.000    0.000    0.012    0.002 __init__.py:882(version)
+        5    0.000    0.000    0.010    0.002 __init__.py:464(version)
+        5    0.000    0.000    0.010    0.002 __init__.py:436(metadata)
+    72719    0.010    0.000    0.010    0.000 {built-in method builtins.getattr}
+       36    0.001    0.000    0.007    0.000 analysis.py:219(analyze_trial_gaze)
+        5    0.000    0.000    0.006    0.001 __init__.py:31(message_from_string)
+        5    0.000    0.000    0.006    0.001 parser.py:56(parsestr)
+        5    0.000    0.000    0.006    0.001 parser.py:41(parse)
+       36    0.000    0.000    0.006    0.000 function_base.py:3992(percentile)
+       16    0.000    0.000    0.006    0.000 feedparser.py:171(feed)
+       21    0.000    0.000    0.005    0.000 feedparser.py:176(_call_parse)
+       21    0.001    0.000    0.005    0.000 feedparser.py:216(_parsegen)
+        7    0.005    0.001    0.005    0.001 {method 'fetchall' of 'sqlite3.Cursor' objects}
+       36    0.000    0.000    0.004    0.000 function_base.py:4547(_quantile_unchecked)
+       36    0.000    0.000    0.004    0.000 function_base.py:3763(_ureduce)
+       72    0.000    0.000    0.004    0.000 analysis.py:172(detect_fixations)
+       72    0.003    0.000    0.004    0.000 analysis.py:150(_usable_runs)
+       36    0.000    0.000    0.004    0.000 function_base.py:4697(_quantile_ureduce_func)
+
+

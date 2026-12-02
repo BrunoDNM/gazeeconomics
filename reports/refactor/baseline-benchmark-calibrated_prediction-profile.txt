@@ -1,0 +1,33 @@
+         96322 function calls in 0.043 seconds
+
+   Ordered by: cumulative time
+   List reduced from 33 to 25 due to restriction <25>
+
+   ncalls  tottime  percall  cumtime  percall filename:lineno(function)
+        1    0.000    0.000    0.043    0.043 benchmark_refactor.py:131(calibrated_prediction)
+     1120    0.009    0.000    0.043    0.000 calibration.py:126(predict)
+     5600    0.002    0.000    0.016    0.000 fromnumeric.py:2100(clip)
+     5600    0.003    0.000    0.014    0.000 fromnumeric.py:53(_wrapfunc)
+     5600    0.004    0.000    0.011    0.000 fromnumeric.py:40(_wrapit)
+     1120    0.004    0.000    0.008    0.000 calibration.py:114(predict_raw)
+     5600    0.001    0.000    0.006    0.000 {method 'clip' of 'numpy.ndarray' objects}
+     1120    0.001    0.000    0.005    0.000 fromnumeric.py:3385(mean)
+     3360    0.002    0.000    0.005    0.000 fromnumeric.py:71(_wrapreduction)
+     5600    0.004    0.000    0.004    0.000 _methods.py:90(_clip)
+     1120    0.002    0.000    0.004    0.000 _methods.py:101(_mean)
+     2240    0.001    0.000    0.004    0.000 fromnumeric.py:2421(all)
+     4480    0.003    0.000    0.003    0.000 {method 'reduce' of 'numpy.ufunc' objects}
+     7840    0.002    0.000    0.002    0.000 {built-in method numpy.asarray}
+     1120    0.000    0.000    0.002    0.000 fromnumeric.py:2322(any)
+     1120    0.000    0.000    0.001    0.000 {built-in method builtins.all}
+     1120    0.001    0.000    0.001    0.000 _methods.py:67(_count_reduce_items)
+    11200    0.001    0.000    0.001    0.000 {built-in method builtins.getattr}
+     3360    0.000    0.000    0.001    0.000 calibration.py:122(<genexpr>)
+     2240    0.000    0.000    0.000    0.000 {built-in method builtins.max}
+     5600    0.000    0.000    0.000    0.000 fromnumeric.py:2096(_clip_dispatcher)
+     3360    0.000    0.000    0.000    0.000 {method 'items' of 'dict' objects}
+     3360    0.000    0.000    0.000    0.000 {built-in method math.isfinite}
+     2240    0.000    0.000    0.000    0.000 {built-in method builtins.issubclass}
+     2240    0.000    0.000    0.000    0.000 {built-in method builtins.len}
+
+

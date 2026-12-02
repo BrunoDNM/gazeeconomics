@@ -1,0 +1,22 @@
+{
+  "deterministic_json_equivalence": true,
+  "excluded_timing_field": "models.*.batch_prediction_ms_per_row",
+  "model_timings": {
+    "ridge": {
+      "baseline_ms_per_row": 0.0024352678207963307,
+      "post_ms_per_row": 0.0025059464730605085
+    },
+    "polynomial_ridge": {
+      "baseline_ms_per_row": 0.005375000000640284,
+      "post_ms_per_row": 0.0053779821038395835
+    },
+    "random_forest": {
+      "baseline_ms_per_row": 0.04681546436456431,
+      "post_ms_per_row": 0.04799776784888569
+    }
+  },
+  "train_rows": 198,
+  "test_rows": 56,
+  "synthetic": true,
+  "physical_latency_measured": false
+}

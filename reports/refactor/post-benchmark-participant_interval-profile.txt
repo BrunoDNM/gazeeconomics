@@ -1,0 +1,33 @@
+         5869 function calls in 0.012 seconds
+
+   Ordered by: cumulative time
+   List reduced from 73 to 25 due to restriction <25>
+
+   ncalls  tottime  percall  cumtime  percall filename:lineno(function)
+        1    0.000    0.000    0.012    0.012 benchmark_refactor.py:189(participant_interval)
+        1    0.006    0.006    0.012    0.012 statistics.py:130(_cluster_interval)
+      200    0.001    0.000    0.004    0.000 {method 'choice' of 'numpy.random._generator.Generator' objects}
+      400    0.000    0.000    0.002    0.000 fromnumeric.py:2979(prod)
+      200    0.000    0.000    0.002    0.000 fromnumeric.py:3385(mean)
+      401    0.001    0.000    0.002    0.000 fromnumeric.py:71(_wrapreduction)
+      200    0.001    0.000    0.002    0.000 _methods.py:101(_mean)
+      604    0.001    0.000    0.001    0.000 {method 'reduce' of 'numpy.ufunc' objects}
+      200    0.000    0.000    0.000    0.000 _methods.py:67(_count_reduce_items)
+      431    0.000    0.000    0.000    0.000 {built-in method builtins.getattr}
+       30    0.000    0.000    0.000    0.000 numeric.py:615(flatnonzero)
+        1    0.000    0.000    0.000    0.000 function_base.py:4292(quantile)
+        1    0.000    0.000    0.000    0.000 function_base.py:4547(_quantile_unchecked)
+        1    0.000    0.000    0.000    0.000 function_base.py:3763(_ureduce)
+        1    0.000    0.000    0.000    0.000 function_base.py:4697(_quantile_ureduce_func)
+        2    0.000    0.000    0.000    0.000 arraysetops.py:138(unique)
+        1    0.000    0.000    0.000    0.000 function_base.py:4765(_quantile)
+        2    0.000    0.000    0.000    0.000 arraysetops.py:323(_unique1d)
+       30    0.000    0.000    0.000    0.000 fromnumeric.py:1881(nonzero)
+        2    0.000    0.000    0.000    0.000 {method 'sort' of 'numpy.ndarray' objects}
+      409    0.000    0.000    0.000    0.000 {built-in method builtins.issubclass}
+       30    0.000    0.000    0.000    0.000 fromnumeric.py:53(_wrapfunc)
+      401    0.000    0.000    0.000    0.000 {method 'items' of 'dict' objects}
+        1    0.000    0.000    0.000    0.000 {numpy.random._generator.default_rng}
+      400    0.000    0.000    0.000    0.000 fromnumeric.py:2974(_prod_dispatcher)
+
+

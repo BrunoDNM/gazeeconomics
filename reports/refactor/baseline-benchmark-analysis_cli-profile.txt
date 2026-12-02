@@ -1,0 +1,33 @@
+         548141 function calls (468447 primitive calls) in 0.136 seconds
+
+   Ordered by: cumulative time
+   List reduced from 396 to 25 due to restriction <25>
+
+   ncalls  tottime  percall  cumtime  percall filename:lineno(function)
+        1    0.000    0.000    0.138    0.138 benchmark_refactor.py:148(analysis_cli)
+        1    0.000    0.000    0.138    0.138 research_cli.py:72(main)
+        3    0.006    0.002    0.130    0.043 research_cli.py:57(dataset)
+     7209    0.002    0.000    0.052    0.000 dataclasses.py:1308(asdict)
+86499/7209    0.027    0.000    0.048    0.000 dataclasses.py:1332(_asdict_inner)
+       36    0.003    0.000    0.033    0.001 statistics.py:27(derive_trial)
+        9    0.012    0.001    0.025    0.003 storage.py:611(load_trials)
+     7202    0.013    0.000    0.022    0.000 dataclasses.py:1540(replace)
+     7209    0.009    0.000    0.015    0.000 dataclasses.py:1278(fields)
+     7237    0.002    0.000    0.011    0.000 __init__.py:183(dumps)
+   159218    0.011    0.000    0.011    0.000 {built-in method builtins.getattr}
+     7237    0.004    0.000    0.010    0.000 encoder.py:183(encode)
+       21    0.007    0.000    0.007    0.000 {method 'fetchall' of 'sqlite3.Cursor' objects}
+        1    0.000    0.000    0.006    0.006 protocol.py:43(runtime_versions)
+        5    0.000    0.000    0.006    0.001 __init__.py:882(version)
+        5    0.000    0.000    0.005    0.001 __init__.py:464(version)
+        5    0.000    0.000    0.005    0.001 __init__.py:436(metadata)
+    86499    0.005    0.000    0.005    0.000 dataclasses.py:1293(<genexpr>)
+    21620    0.003    0.000    0.005    0.000 dataclasses.py:1296(_is_dataclass_instance)
+     7238    0.004    0.000    0.004    0.000 encoder.py:205(iterencode)
+       36    0.000    0.000    0.003    0.000 analysis.py:216(analyze_trial_gaze)
+        5    0.000    0.000    0.003    0.001 __init__.py:31(message_from_string)
+       36    0.000    0.000    0.003    0.000 function_base.py:3992(percentile)
+        5    0.000    0.000    0.003    0.001 parser.py:56(parsestr)
+        5    0.000    0.000    0.003    0.001 parser.py:41(parse)
+
+

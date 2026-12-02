@@ -1,0 +1,33 @@
+         88482 function calls in 0.080 seconds
+
+   Ordered by: cumulative time
+   List reduced from 33 to 25 due to restriction <25>
+
+   ncalls  tottime  percall  cumtime  percall filename:lineno(function)
+        1    0.001    0.001    0.080    0.080 benchmark_refactor.py:181(calibrated_prediction)
+     1120    0.018    0.000    0.079    0.000 calibration.py:131(predict)
+     5600    0.004    0.000    0.033    0.000 fromnumeric.py:2100(clip)
+     5600    0.005    0.000    0.029    0.000 fromnumeric.py:53(_wrapfunc)
+     5600    0.008    0.000    0.023    0.000 fromnumeric.py:40(_wrapit)
+     5600    0.003    0.000    0.012    0.000 {method 'clip' of 'numpy.ndarray' objects}
+     1120    0.001    0.000    0.010    0.000 fromnumeric.py:3385(mean)
+     5600    0.009    0.000    0.009    0.000 _methods.py:90(_clip)
+     1120    0.003    0.000    0.008    0.000 _methods.py:101(_mean)
+     1120    0.004    0.000    0.006    0.000 calibration.py:122(_predict_standardized)
+     2240    0.002    0.000    0.006    0.000 fromnumeric.py:71(_wrapreduction)
+     3360    0.005    0.000    0.005    0.000 {method 'reduce' of 'numpy.ufunc' objects}
+     1120    0.001    0.000    0.004    0.000 fromnumeric.py:2322(any)
+     6720    0.004    0.000    0.004    0.000 {built-in method numpy.asarray}
+     1120    0.001    0.000    0.004    0.000 fromnumeric.py:2421(all)
+     1120    0.001    0.000    0.002    0.000 {built-in method builtins.all}
+     1120    0.002    0.000    0.002    0.000 _methods.py:67(_count_reduce_items)
+    11200    0.002    0.000    0.002    0.000 {built-in method builtins.getattr}
+     3360    0.001    0.000    0.001    0.000 calibration.py:127(<genexpr>)
+     5600    0.001    0.000    0.001    0.000 fromnumeric.py:2096(_clip_dispatcher)
+     2240    0.001    0.000    0.001    0.000 {built-in method builtins.max}
+     3360    0.001    0.000    0.001    0.000 {built-in method math.isfinite}
+     2240    0.000    0.000    0.000    0.000 {built-in method builtins.issubclass}
+     2240    0.000    0.000    0.000    0.000 {method 'items' of 'dict' objects}
+     1120    0.000    0.000    0.000    0.000 {built-in method numpy.core._multiarray_umath.normalize_axis_index}
+
+

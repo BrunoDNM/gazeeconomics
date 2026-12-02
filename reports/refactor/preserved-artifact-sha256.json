@@ -1,0 +1,13 @@
+{
+  "reports/synthetic_benchmark.json": "7fb020f56024a84f1dca96486902b7dc3856ff54234d28771f2df9e7d546e4c3",
+  "reports/test_results.txt": "e5b3d15264deb3848ad0d1e1f64336b21e4d46c5186594d4abb7e48fa2a42207",
+  "reports/environment.txt": "7090646eb42e9fe52936ba42632ed91090a16644f04b9980aab907bfe3e9d13a",
+  "reports/migration/original-sha256.json": "c0e2161e2893b8c62c7c5b47feb5e4374cd7327d8c8e8790079ccb93b502a8ba",
+  "reports/migration/post-tests.txt": "1e48074b62a7fad6c0c91b53510280ca1f43991e334d5616862f5f0d8f10abcf",
+  "reports/migration/post-synthetic-benchmark.json": "5a5b83992cdd81d2c1bf66a7f0a4e077cad2e24504b60c4b570974ed8880df56",
+  "reports/migration/baseline-tests.txt": "88e5016e4df36ae18545b10d364f76a77c2f8418bb1e9383b8562a5c69807fff",
+  "reports/migration/synthetic-equivalence.json": "927bffad448c8e56b9e760b21a55e23ce50aea281c68b782c431b761c6653dac",
+  "reports/migration/audit-inventory.txt": "d924855e40dde66eb3e174eecb1d83e9fac828e8584464062278bbd58aa290fa",
+  "reports/migration/baseline-synthetic-benchmark.json": "a38977556fcdca98db0b18f6ff969e7199a5aaed79961924a2bca38c64fef3bf",
+  "reports/migration/integrity.json": "83ee20d13b4db31b8c80cd6033a7aa321eb4fc9d48e103b8ba7f7d61b5a27db2"
+}

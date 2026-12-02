@@ -1,0 +1,33 @@
+         41276 function calls (41214 primitive calls) in 0.031 seconds
+
+   Ordered by: cumulative time
+   List reduced from 324 to 25 due to restriction <25>
+
+   ncalls  tottime  percall  cumtime  percall filename:lineno(function)
+        1    0.000    0.000    0.031    0.031 benchmark_refactor.py:136(grouped_calibration)
+        1    0.014    0.014    0.031    0.031 calibration.py:350(_cross_validate)
+        5    0.001    0.000    0.014    0.003 calibration.py:242(_fit_ridge)
+       10    0.000    0.000    0.010    0.001 base.py:1381(wrapper)
+       10    0.000    0.000    0.009    0.001 _ridge.py:1228(fit)
+       10    0.000    0.000    0.007    0.001 _ridge.py:919(fit)
+       61    0.000    0.000    0.005    0.000 validation.py:733(check_array)
+       10    0.000    0.000    0.003    0.000 _base.py:113(_preprocess_data)
+       10    0.000    0.000    0.003    0.000 _ridge.py:614(_ridge_regression)
+      961    0.002    0.000    0.002    0.000 {built-in method numpy.asarray}
+       61    0.000    0.000    0.002    0.000 validation.py:44(_nw_into_df_or_series)
+       10    0.000    0.000    0.002    0.000 validation.py:2932(validate_data)
+      792    0.001    0.000    0.002    0.000 calibration.py:268(_predict_from_parts)
+       20    0.000    0.000    0.002    0.000 validation.py:2095(_check_sample_weight)
+       10    0.000    0.000    0.002    0.000 validation.py:1186(check_X_y)
+       71    0.000    0.000    0.001    0.000 dependencies.py:58(is_into_dataframe)
+       61    0.000    0.000    0.001    0.000 validation.py:107(_assert_all_finite)
+       71    0.000    0.000    0.001    0.000 dependencies.py:619(_is_native_dataframe)
+       10    0.000    0.000    0.001    0.000 base.py:546(_validate_params)
+       90    0.000    0.000    0.001    0.000 _array_api.py:470(get_namespace_and_device)
+       61    0.000    0.000    0.001    0.000 dependencies.py:76(is_into_series)
+       10    0.000    0.000    0.001    0.000 _ridge.py:215(_solve_cholesky)
+      264    0.000    0.000    0.001    0.000 _utils.py:1595(_hasattr_static)
+       61    0.000    0.000    0.001    0.000 dependencies.py:606(_is_native_series)
+      264    0.000    0.000    0.001    0.000 inspect.py:1845(getattr_static)
+
+

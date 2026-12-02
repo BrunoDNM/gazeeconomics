@@ -1,0 +1,3 @@
+-r requirements.txt
+# Optional columnar exports. The analysis itself uses NumPy/scikit-learn.
+pyarrow>=16,<24
